@@ -1,0 +1,617 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+}
+#main{
+    width: 100%;
+    height: 100%;
+    background-color: rgb(172, 172, 18);
+    padding: 0.1px;
+}
+
+#topnav{
+    width: 100%;
+    height: 5vh;
+    background-color: #0066cb;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 20px;
+    color: white;
+}
+
+#topnavleft{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 15px;
+    gap: 10px;
+}
+#topnavleft1{
+    height: 5vh;
+    display: flex;
+    align-items: center;
+    /* justify-content: space-between; */
+    gap: 5px;
+    border-left:1px solid white;
+    border-right:1px solid white;
+    padding: 0px 5px;
+
+}
+#topnavleft2{
+    height: 5vh;
+    display: flex;
+    align-items: center;
+    /* justify-content: space-between; */
+    gap: 5px;
+    border-right:1px solid white;
+    padding-right:10px;
+}
+
+#topnavleft h5{
+    font-size: 0.8vw;
+    font-weight: 600;
+}
+#topnavleft i{
+    font-size: 0.9vw;
+    font-weight: 500;
+}
+
+#topnavright{
+    height: 5vh;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border-left:1px solid white;
+    border-right:1px solid white;
+    padding: 0px 5px;
+}
+#topnavright1{
+    border-right: 1px solid white;
+    height: 5vh;
+    padding-right: 6px;
+}
+#topnavright1 h5{
+    padding: 15px 5px ;
+}
+
+#topnavright2{
+    border-right: 1px solid white;
+    height: 5vh;
+    padding-right: 7px;
+}
+#topnavright2,#topnavright3{
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+#topnavright h5{
+    font-size: 0.8vw;
+    font-weight: 600;
+}
+
+#bottomnav{
+    width: 100%;
+    height: 10vh;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 25px;
+}
+
+#bottomnavleft h2{
+    font-size: 3vw;
+    font-weight: 700;
+}
+
+#bottomnavcenter{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+#bottomnavcenter h4{
+    font-size: 1.1vw;
+}
+#bottomnavright{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#centercontent{
+    width: 100%;
+    height: 75vh;
+    background-color: #f8f8f8;
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    text-align: center;
+}
+#centercontentleft{
+    padding: 90px 50px;
+    width: 50%;
+    height: 100%;
+}
+#centercontentleft h4{
+    color: #2d7dd3;
+    font-size: 3vw;
+    font-family: cursive;
+    margin-bottom: 15px;
+}
+#centercontentleft h1{
+    font-size: 4vw;
+    margin-bottom: 15px;
+
+}
+
+#centercontentleft h5{
+    font-size: 2vw;
+    font-weight: 300;
+    margin-bottom: 60px;
+
+}
+
+#centercontentleft #button1{
+    border: none;
+    border-radius: 7px;
+    padding: 20px 50px;
+    background-color: #0066cb;
+    color: white;
+    font-size: 17px;
+    font-weight: 500;
+
+}
+
+#centercontentleft #button2{
+    border:2px solid #0066cb;
+    border-radius: 7px;
+    padding: 20px 50px;
+    background-color: white;
+    color:#0066cb;
+    font-size: 16px;
+    font-weight: 500;
+    margin-left: 50px;
+}
+#centercontentright{
+    width: 50%;
+    height: 100%;
+}
+#centercontentright img{
+    width: fit-content;
+    height: 100%;
+    object-fit: cover;
+}
+#iconswithtext{
+    width: 100%;
+    height: 15vh;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#icon1,#icon2,#icon3,#icon4{
+    width: 80vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+#icon1 img{
+    font-size: 40px;
+    font-weight: 500;
+}
+#icon2 img{
+    font-size: 40px;
+    font-weight: 500;
+}
+#icon3 i{
+    font-size: 40px;
+    font-weight: 500;
+}
+#icon4 i{
+    font-size: 40px;
+    font-weight: 500;
+}
+#text1 h5{
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+#text2 h5{
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+#text3 h5{
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+#text4 h5{
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+#text1 p{
+    font-size: 14px;
+    font-weight: 300;
+}
+#text2 p{
+    font-size: 14px;
+    font-weight: 300;
+}
+#text3 p{
+    font-size: 14px;
+    font-weight: 300;
+}
+#text4 p{
+    font-size: 14px;
+    font-weight: 300;
+}
+
+#secondsection{
+    width: 100%;
+    height: 70vh;
+    /* background-color: rgb(0, 191, 255); */
+    padding: 50px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#secondsectionleft{
+    width: 45%;
+    height: 100%;
+    background: linear-gradient(to right,rgb(255, 255, 255), lightblue);
+    border-radius: 7px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+}
+#secondsectionleft1{
+    width: 58%;
+    height: 100%;
+}
+#secondsectionleft1 img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#secondsectionleft2{
+    width: 42%;
+    height: 100%;
+    text-align: right;
+    margin-right: 40px;
+}
+#secondsectionleft2 h5{
+    padding-top: 40px;
+    font-size: 2vw;
+    color: #2d7dd3;
+    font-weight: 500;
+    padding-bottom: 15px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+#secondsectionleft2 h3{
+    font-size: 33px;
+    color: #000000;
+    font-weight: 500;
+    padding-bottom: 15px;
+}
+
+#secondsectionleft2 p{
+    font-size: 27px;
+    font-weight: 100;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 8px;
+}
+
+#secondsectionbutton1{
+    margin-top: 10px;
+    border: 2px solid black;
+    padding: 15px 30px;
+    background: transparent;
+    border-radius: 29px;
+}
+
+#secondsectionright{
+    width: 53%;
+    height: 100%;
+    /* background-color: yellow; */
+    display: grid;
+    grid-template-columns: 50% 50% 50%;
+    grid-template-rows: 50% 48%;
+    gap: 15px;
+}
+#secondsectionRleft{
+    /* background-color: blue; */
+    background-image: url(https://static.vecteezy.com/system/resources/previews/050/967/927/non_2x/big-brown-leather-bag-standing-on-white-background-photo.jpg);
+    background-position: center;
+    background-size: cover;
+    border-radius: 10px;
+    padding: 15px 15px;
+}
+#secondsectionRleft p{
+    width:fit-content;
+    padding: 6px 6px;
+    background-color:rgb(53, 127, 197);
+    color: white;
+    font-weight: 100;
+}
+#secondsectionRleft h3{
+    padding-top: 20px;
+    font-size: 3em;
+    color:white;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+#secondsectionRleft button{
+    padding-top: 20px;
+    border: none;
+    background: transparent;
+    font-size: 1.3em;
+    color: white;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+    font-weight: 100;
+}
+#secondsectionRright{
+    /* background-color: rgb(255, 0, 221); */
+    background-image: url(https://img.freepik.com/premium-photo/two-watches-black-pink-color-without-numbers-black-table-light-paper-place-your-text_134398-232.jpg?ga=GA1.1.1526421738.1739687226&semt=ais_hybrid&w=740);
+    background-position: center;
+    background-size: cover;
+    border-radius: 10px;
+    padding: 15px 15px;
+}
+#secondsectionRright p{
+    width:fit-content;
+    padding: 6px 6px;
+    background-color:rgb(53, 127, 197);
+    color: white;
+    font-weight: 100;
+}
+#secondsectionRright h3{
+    padding-top: 20px;
+    font-size: 3em;
+    color:white;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+#secondsectionRright button{
+    padding-top: 20px;
+    border: none;
+    background: transparent;
+    font-size: 1.3em;
+    color: white;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+    font-weight: 100;
+}
+#secondsectionRbottom{
+    grid-column: 1/3;
+    /* background-color: rgb(0, 255, 136); */
+    background-image: url(https://thumbs.dreamstime.com/z/welcome-back-to-school-web-banner-yellow-backpack-bag-background-ai-generative-332844069.jpg?ct=jpeg);
+    background-position: center;
+    background-size: cover;
+    border-radius: 10px;
+    padding: 15px 15px;
+}
+#secondsectionRbottom p{
+    color: white;
+    font-weight: 100;
+    font-size: 1.5em;
+}
+#secondsectionRbottom h3{
+    padding-top: 10px;
+    font-size: 3em;
+    color:white;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+#secondsectionRbottom button{
+    padding-top: 10px;
+    border: none;
+    background: transparent;
+    font-size: 1.3em;
+    color: white;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+    font-weight: 100;
+}
+#products{
+    width: 100%;
+    height: 100vh;
+    /* background-color: goldenrod; */
+    /* padding-right:20px;
+    padding-left:20px; */
+}
+#productheading{
+    width: 100%;
+    height: 5vh;
+    /* background-color: aquamarine; */
+    
+}
+#productheading h2{
+    font-size: 2em;
+    font-weight: 600;
+    text-align: center;
+}
+#productnav{
+    width: 100%;
+    height: 5vh;
+    /* background-color: #c6e70e; */
+    /* position: relative; */
+    text-align: center;
+}
+#productnav button{
+    font-size: 1.2em;
+    text-decoration: none;
+    color: black;
+    padding-left: 10px;
+    background: transparent;
+    border: none;
+}
+#productnav button:hover{
+    text-decoration: underline;
+    text-decoration-color: rgb(12, 126, 233);
+    text-decoration-thickness: 2px;
+}
+
+#Allproduct{
+    width: 90%;
+    height: 88vh;
+    /* background-color: blue; */
+    display: grid;
+    grid-template-columns: 20% 20% 20% 20% 20%;
+    grid-template-rows:50% 50% ;
+    gap: 2px;
+    margin-left: 50px;
+}
+.Allproducts1{
+    width: 95%;
+    height: 97%;
+    /* background-color: yellow; */
+    border: 1px solid black;
+}
+.Allproducts1 img{
+    width: 100%;
+    height: 70%;
+    object-fit: cover;
+    object-position:top;
+}
+.Allproducts1 h4{
+    padding-top:5px;
+    font-size: 1em;
+    font-weight: 600;
+    font-family: sans-serif;
+}
+.Allproducts1 h6{
+    font-size: 0.7em;
+    font-weight: 400;
+    font-family: sans-serif;
+
+}
+.Allproducts1 i{
+    color:goldenrod;
+    padding-top: 5px;
+    font-size: 0.8em;
+}
+.Allproducts1 h5{
+    font-size: 0.9em;
+    font-family: sans-serif;
+    font-weight: 500;
+    padding-top: 5px;
+}
+#twodivcontent{
+    margin-top: 60px;
+    width: 100%;
+    height: 30vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+.twodivCont{
+    height: 100%;
+    position: relative;
+}
+.twodivCData2{
+    position: absolute;
+    top: 0;
+    padding: 40px;
+}
+.twodivCData2 p{
+    padding-top: 6px;
+    font-size: 1.2em;
+    font-weight: 100;
+    font-family: sans-serif;
+}
+.twodivCData2 span{
+    font-size: 1.2em;
+    font-weight: 100;
+    color: #2d7dd3;
+}
+.twodivCData2 h3{
+    padding-top: 15px;
+    font-size: 2.5em;
+    font-weight: 600;
+}
+.twodivCData2 button{
+    border: none;
+    background-color: transparent;
+    padding-top: 15px;
+    font-size: 1em;
+    cursor: pointer;
+}
+#scroller{
+    width: 100%;
+    height: 50vh;
+    /* background-color: #2d7dd3; */
+    display: grid;
+    grid-template-columns: 20% 20% 20% 20% 20%;
+    padding: 40px 120px 40px 120px;
+}
+#scrollerheading{
+    text-align: center;
+    margin-top: 40px;
+    font-size: 1.5em;
+}
+.ScrollerProduct1{
+    width: 90%;
+    height: 90%;
+    background-color: rgb(255, 255, 255);
+    position: relative;
+    overflow: hidden;
+}
+.ScrollerProduct1:hover{
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+}
+.ScrollerProduct1 img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    padding:30px ;
+}
+.ScrollerProduct1 img:hover{
+    transition: transform 0.3s ease-in-out;
+    transform: scale(1.1);
+}
+.ScrollerProduct1:hover{
+    color: #2d7dd3;
+}
+.ScrollerProduct1:hover .Scrolleroverlay{
+    background-color: aliceblue;
+}
+.Scrolleroverlay{
+    width: 80%;
+    height: 20%;
+    background-color: rgba(250, 249, 249, 0.288);
+    position: absolute;
+    top: 60%;
+    margin-left: 30px;
+}
+.Scrolleroverlay h4{
+    font-size: 1.2em;
+    padding-left:110px ;
+    padding-top: 15px;
+}
+.Scrolleroverlay p{
+    font-size: 1.2em;
+    padding-left:90px ;
+    font-family: sans-serif;
+    color: black;
+}
+/* @media only screen and (max-width: 1920px){
+    #productnav{
+        padding-left: 770px;
+    }
+} */
